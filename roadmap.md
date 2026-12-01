@@ -7,5 +7,5 @@
 ## Google Search Console setup
 - [x] Check the linked Google connection and property access.
 - [x] Confirm a valid published same-origin sitemap and add Google's verification tag.
-- [ ] Publish the verification tag with approval and confirm it is live.
-- [ ] Verify ownership, add the property, and submit the sitemap.
+- [x] Publish the verification tag with approval and confirm it is live.
+- [x] Verify ownership, add the property, and submit the sitemap.
